@@ -1,0 +1,28 @@
+{
+  "name": "send_email",
+  "description": "Send an outgoing email via Resend. Use this for first-reach outbound messages to contacts.",
+  "entrypoint": "run.py",
+  "async": false,
+  "parameters": {
+    "to": {
+      "type": "string",
+      "description": "Recipient email address. Supports friendly name format: 'Name <email@example.com>'. For multiple recipients, separate with commas."
+    },
+    "subject": {
+      "type": "string",
+      "description": "Email subject line."
+    },
+    "body": {
+      "type": "string",
+      "description": "Email body as plain text."
+    },
+    "cc": {
+      "type": "string",
+      "description": "CC recipient(s). Comma-separated addresses. Optional."
+    },
+    "reply_to": {
+      "type": "string",
+      "description": "Reply-to address. Optional."
+    }
+  }
+}

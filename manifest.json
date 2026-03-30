@@ -1,0 +1,14 @@
+{
+  "name": "resend",
+  "description": "Send outgoing emails via Resend.",
+  "config": {
+    "api_key": {
+      "description": "Resend API key (from resend.com/api-keys)",
+      "required": true
+    },
+    "from_email": {
+      "description": "Sender email address (must be a verified domain in Resend, e.g. 'You <you@yourdomain.com>')",
+      "required": true
+    }
+  }
+}
